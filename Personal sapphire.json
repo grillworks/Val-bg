@@ -1,8 +1,8 @@
 {
-	"name": "Untitled theme",
-	"description": "",
+	"name": "Personal sapphire",
+	"description": "Ciel-senpai is the best woman in the world",
 	"authors": [
-		{ "name": "Your Name", "id": "0" }
+		{ "name": "Galathon", "id": "0" }
 	],
 	"semanticColors": {
 		"BACKGROUND_BASE_LOW": ["#001227", "#f7feff"],
