@@ -1,6 +1,6 @@
 {
-	"name": "Blue",
-	"description": "Im trying to change the fuucking notification ping color.",
+	"name": "Dusk",
+	"description": "A starter theme. Make it yours.",
 	"authors": [
 		{ "name": "Your Name", "id": "0" }
 	],
@@ -54,7 +54,7 @@
 		"MOBILE_ACTIONSHEET_GRADIENT_BACKGROUND_DEFAULT": ["#001e27"],
 		"MOBILE_ALERT_BACKGROUND_DEFAULT": ["#001e27"],
 		"MOBILE_CHATINPUT_BACKGROUND_ACTIVE": ["#2f2941"],
-		"MOBILE_CHATINPUT_BACKGROUND_DEFAULT": ["#2a2439"],
+		"MOBILE_CHATINPUT_BACKGROUND_DEFAULT": ["#003342"],
 		"MOBILE_CHAT_NEW_MESSAGE_BORDER": ["#3e9fdab8"],
 		"MOBILE_CHAT_NEW_MESSAGE_TEXT": ["#4fafff"],
 		"MOBILE_EXPRESSION_PICKER_BACKGROUND_DEFAULT": ["#211c2e"],
